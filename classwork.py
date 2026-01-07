@@ -1,0 +1,6 @@
+print ("Question 1")
+print("life is like a book.some chapter are sad, \nsome are happy,some are exiting,but if never turn the page \nyou will never know what the next chapter holds")
+print ("Question 2a")
+print("shopping list:\n\tfruit:\n\t\tApple\n\t\tMango\n\t\tBanana\n\tVegetable:\n\t\ttomatoes\n\t\tonion")
+print ("Question 2b")
+print("name:\t\tAbdulslalami Hikmat\nDepartment:\tComputer science\nFaculty:\tICT\ncourse:\t\tCSC311")
